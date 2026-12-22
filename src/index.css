@@ -1,0 +1,115 @@
+@import "tailwindcss";
+
+@theme {
+  /* Palette tokens from Stitch design */
+  --color-primary: #780026;
+  --color-on-primary: #FFFFFF;
+  --color-primary-container: #9F1239;
+  --color-on-primary-container: #FFE4E8;
+
+  --color-secondary: #006399;
+  --color-on-secondary: #FFFFFF;
+  --color-secondary-container: #E0F2FE;
+  --color-on-secondary-container: #003352;
+
+  --color-tertiary: #004231;
+  --color-on-tertiary: #FFFFFF;
+  --color-tertiary-container: #D1FAE5;
+  --color-on-tertiary-container: #002116;
+
+  --color-guidance: #2D6A4F;
+  --color-on-guidance: #FFFFFF;
+  --color-guidance-container: #E6F4EA;
+  --color-on-guidance-container: #143625;
+  --color-guidance-warm: #FEF3C7;
+  --color-on-guidance-warm: #5C3D00;
+  --color-guidance-amber: #D97706;
+
+  --color-service: #9A3412;
+  --color-on-service: #FFFFFF;
+  --color-service-container: #FFEDD5;
+  --color-on-service-container: #431407;
+
+  --color-club: #5B21B6;
+  --color-on-club: #FFFFFF;
+  --color-club-container: #EDE9FE;
+  --color-on-club-container: #2E1065;
+
+  --color-social: #0E7490;
+  --color-on-social: #FFFFFF;
+  --color-social-container: #CFFAFE;
+  --color-on-social-container: #164E63;
+
+  --color-error: #BA1A1A;
+  --color-on-error: #FFFFFF;
+  --color-error-container: #FFDAD6;
+  --color-on-error-container: #93000A;
+
+  --color-background: #FBF9F5;
+  --color-on-background: #1E1B1A;
+  --color-surface: #FBF9F5;
+  --color-surface-dim: #EAE4DA;
+  --color-surface-bright: #FFFFFF;
+  --color-surface-container-lowest: #FFFFFF;
+  --color-surface-container-low: #F5F1EA;
+  --color-surface-container: #EFEAE1;
+  --color-surface-container-high: #E7E1D6;
+  --color-surface-container-highest: #DFD8CC;
+  --color-on-surface: #1E1B1A;
+  --color-surface-variant: #EFEAE1;
+  --color-on-surface-variant: #574E4C;
+  --color-outline: #7D716E;
+  --color-outline-variant: #DDD6CC;
+  --color-inverse-surface: #2C2625;
+  --color-inverse-on-surface: #FBF9F5;
+  --color-inverse-primary: #FFB2BA;
+
+  /* Typography */
+  --font-display: "Anuphan", "IBM Plex Sans Thai", sans-serif;
+  --font-headline: "Anuphan", "IBM Plex Sans Thai", sans-serif;
+  --font-title: "IBM Plex Sans Thai", sans-serif;
+  --font-body: "IBM Plex Sans Thai", sans-serif;
+  --font-label: "IBM Plex Sans Thai", sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+
+  /* Radii */
+  --radius-sm: 4px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #FBF9F5;
+    color: #1E1B1A;
+  }
+
+  body {
+    font-family: "IBM Plex Sans Thai", sans-serif;
+    overflow-x: hidden;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}

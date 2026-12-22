@@ -1,0 +1,6 @@
+{
+  "name": "ดาราวิทย์ ม.6 — Subject Hub",
+  "description": "ศูนย์รวมบทเรียนโลก ดาราศาสตร์ และอวกาศ ม.6 พร้อมห้องทดลองจำลองกฎเคปเลอร์ แผนภาพ H-R เส้นเวลาเอกภพ และระบบบันทึกความคืบหน้าการเรียน",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
